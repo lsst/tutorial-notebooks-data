@@ -8,6 +8,7 @@ The [Rubin Science Platform](https://data.lsst.cloud/) Notebook Aspect provides 
 In the menu bar of the Notebook Aspect (above) click on “Tutorials” to see a drop down menu of all the tutorials in the [tutorial-notebooks repository](https://github.com/lsst/tutorial-notebooks/). Select the desired tutorial (the first will always be an introductory-level tutorial). A writeable version will automatically open for execution, and will be saved into the folder /notebooks/tutorials/.
 
 ### Recent data releases
+* [Prompt Products website and documentation](https://prompt-products.lsst.io/)
 * [Data Preview 2 (DP2) website and documentation](https://dp2.lsst.io/)
 * [Data Preview 1 (DP1) website and documentation](https://dp1.lsst.io/)
 
@@ -19,10 +20,12 @@ In the menu bar of the Notebook Aspect (above) click on “Tutorials” to see a
 * [Tutorials github repo](https://github.com/lsst/tutorial-notebooks/)
 
 ### Data policy
-Only Rubin data rights holders may have an account in the Rubin Science Platform (RSP) and access the Rubin data products. All scientists and students in the US and Chile, plus named members of international in-kind teams, have Rubin data rights. [Learn more about the Rubin data policy](https://rubinobservatory.org/for-scientists/data-products/data-policy).
+Only Rubin data rights holders may have an account in the Rubin Science Platform (RSP) and access the Rubin data products. All scientists and students in the US and Chile, plus named members of international in-kind teams, have Rubin data rights. [Learn more about the Rubin data policy](https://rubinobservatory.org/for-scientists/data-policy).
 Questions about data rights should be posted in the Support category of the Rubin Community Forum.
 
 ### How to cite Rubin Observatory
+
+**Citing Prompt Products**: Publications based on the products of Prompt processing, including alerts, must cite the Prompt paper and use the DOIs for the relevant data products. [Learn more about how to cite Prompt Products](https://prompt-products.lsst.io/cite.html).
 
 **Citing Data Preview 2**: Publications based on the DP2 data products must cite the DP2 paper and use the DOIs for the relevant data products. [Learn more about how to cite Data Preview 2](https://dp2.lsst.io/cite/index.html).
 
@@ -41,4 +44,4 @@ Questions about data rights should be posted in the Support category of the Rubi
 
 
 ---
-*Last Updated: July 2026*
+*Last Updated: Dec 15 2026*
